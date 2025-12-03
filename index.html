@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Endear Lab | 濒危动物可爱IP设计馆</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <header class="hero">
+    <nav class="nav">
+      <div class="logo">Endear<span>Lab</span></div>
+      <div class="nav-links">
+        <a href="#species">IP家族</a>
+        <a href="#story">世界观</a>
+        <a href="#lab">设计实验室</a>
+        <a href="#adopt">行动</a>
+      </div>
+      <button class="pill-btn ghost" id="themeToggle" aria-label="切换主题">夜航</button>
+    </nav>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">濒危动物可爱IP · 时尚门户</p>
+        <h1>让濒危的生命，拥有<br /><span class="gradient-text">潮流的第二次亮相</span></h1>
+        <p class="lede">用设计讲述故事，用交互让守护发生。Endear Lab 将濒危动物转译成都市风格的柔软角色，让更多人感受野生的灵动。</p>
+        <div class="cta-row">
+          <a class="pill-btn" href="#species">浏览IP家族</a>
+          <a class="pill-btn ghost" href="#lab">走进设计实验室</a>
+        </div>
+        <div class="badge-row">
+          <div class="badge">XR Ready</div>
+          <div class="badge">可持续材质概念</div>
+          <div class="badge">跨界联名开放</div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="hero-card">
+          <div class="hero-card__title">云豹 Nova</div>
+          <p class="hero-card__desc">以星尘与雾气为灵感，定格它在夜林中的优雅回眸。</p>
+          <div class="status-pills">
+            <span>Night Glow</span>
+            <span>Hologram Print</span>
+            <span>Carbon Neutral</span>
+          </div>
+          <div class="sparkles">
+            <span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section stats" aria-label="设计维度">
+      <div class="section-header">
+        <p class="eyebrow">Design Metrics</p>
+        <h2>每一个IP，都来自严苛的设计自律</h2>
+      </div>
+      <div class="stat-grid">
+        <div class="stat-card reveal">
+          <p class="stat-num">18</p>
+          <p class="stat-label">物种灵感草图</p>
+        </div>
+        <div class="stat-card reveal">
+          <p class="stat-num">64%</p>
+          <p class="stat-label">循环材质利用率</p>
+        </div>
+        <div class="stat-card reveal">
+          <p class="stat-num">12+</p>
+          <p class="stat-label">城市快闪共创</p>
+        </div>
+        <div class="stat-card reveal">
+          <p class="stat-num">4.9</p>
+          <p class="stat-label">社群好感评分</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="species">
+      <div class="section-header">
+        <p class="eyebrow">IP 家族</p>
+        <h2>濒危动物的时髦化身</h2>
+        <p class="section-lede">每个角色都配有不同的材质、灯光与故事线，让喜爱有温度的设计成为自然的祝福。</p>
+      </div>
+      <div class="card-grid">
+        <article class="ip-card reveal active" data-name="Nova 云豹">
+          <div class="floating-tag">全新</div>
+          <h3>Nova 云豹</h3>
+          <p>星云雾化渐变，眼角金属描边，幽夜中柔软的光。</p>
+          <div class="meta-row">
+            <span>夜行者系列</span>
+            <span>Holo 织物</span>
+          </div>
+          <button class="pill-btn small" data-action="detail">听故事</button>
+        </article>
+        <article class="ip-card reveal" data-name="Lumi 雪鸮">
+          <h3>Lumi 雪鸮</h3>
+          <p>冰川蓝与珍珠白的层叠羽翼，静谧而闪耀。</p>
+          <div class="meta-row">
+            <span>极地守护</span>
+            <span>羽感皮革</span>
+          </div>
+          <button class="pill-btn small" data-action="detail">听故事</button>
+        </article>
+        <article class="ip-card reveal" data-name="Rinko 猩鲨">
+          <h3>Rinko 猩鲨</h3>
+          <p>荧光珊瑚与海雾紫的碰撞，折射深海的勇敢。</p>
+          <div class="meta-row">
+            <span>海洋电气</span>
+            <span>水光皮革</span>
+          </div>
+          <button class="pill-btn small" data-action="detail">听故事</button>
+        </article>
+        <article class="ip-card reveal" data-name="Moss 绿犀">
+          <h3>Moss 绿犀</h3>
+          <p>苔藓织物包裹的力量感，带着森林雨后的气息。</p>
+          <div class="meta-row">
+            <span>雨林漫游</span>
+            <span>再生纤维</span>
+          </div>
+          <button class="pill-btn small" data-action="detail">听故事</button>
+        </article>
+      </div>
+      <div class="detail-panel" aria-live="polite">
+        <div class="panel-content">
+          <p class="eyebrow">角色情绪</p>
+          <h3 id="panelTitle">Nova 云豹 · 雾间闪光</h3>
+          <p id="panelCopy">她在夜林里轻声踩过落叶，每一次停顿都会有星尘从尾尖飘落。我们用半透明的雾化 TPU 让这份灵动在现实中被触摸。</p>
+          <div class="chip-row">
+            <span class="chip">Mood: Lyrical</span>
+            <span class="chip">Palette: 暗霓虹</span>
+            <span class="chip">Collab Ready</span>
+          </div>
+        </div>
+        <div class="panel-visual">
+          <div class="panel-orb"></div>
+          <div class="panel-glow"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="story">
+      <div class="section-header">
+        <p class="eyebrow">世界观</p>
+        <h2>让潮流成为保护的媒介</h2>
+        <p class="section-lede">在「Endear City」里，夜行的云豹是光的导游，雪鸮是风的邮差，绿犀托起了雨林的信件。我们用交互叙事让守护发生。</p>
+      </div>
+      <div class="story-grid">
+        <div class="story-card reveal">
+          <h3>多感官叙事</h3>
+          <p>将 IP 香氛、触感材质与可穿戴光效结合，打造真实可体验的情境快闪。</p>
+          <div class="progress">
+            <span style="width: 85%"></span>
+          </div>
+        </div>
+        <div class="story-card reveal">
+          <h3>数字孪生</h3>
+          <p>每一只角色都拥有可用于 AR / XR 的高精度数字模型，让线上线下设计灵感无缝共创。</p>
+          <div class="progress">
+            <span style="width: 78%"></span>
+          </div>
+        </div>
+        <div class="story-card reveal">
+          <h3>社群共创</h3>
+          <p>开启「濒危动物贴纸挑战」与「夜行漫游地图」活动，用温柔的行动捕捉更多守护者。</p>
+          <div class="progress">
+            <span style="width: 92%"></span>
+          </div>
+        </div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-header">
+          <h3>守护时间轴</h3>
+          <p>点击节点感受每个里程碑。</p>
+        </div>
+        <div class="timeline-track" role="list">
+          <button class="timeline-node active" data-index="0" role="listitem">触发灵感</button>
+          <button class="timeline-node" data-index="1" role="listitem">材质实验</button>
+          <button class="timeline-node" data-index="2" role="listitem">城市快闪</button>
+          <button class="timeline-node" data-index="3" role="listitem">公益发布</button>
+        </div>
+        <div class="timeline-detail" id="timelineDetail">从一本绝版自然杂志得到灵感，开始用柔软的体态记录濒危的力量。</div>
+      </div>
+    </section>
+
+    <section class="section" id="lab">
+      <div class="section-header">
+        <p class="eyebrow">设计实验室</p>
+        <h2>交互式Moodboard</h2>
+        <p class="section-lede">滑动查看不同的材质、光效与色板；点击“锁定”将灵感加入你的收藏。</p>
+      </div>
+      <div class="lab-grid">
+        <div class="lab-view">
+          <div class="lab-hero">
+            <p class="eyebrow" id="labLabel">夜色雾面</p>
+            <h3 id="labTitle">Nova 云豹 · Midnight Bloom</h3>
+            <p id="labCopy">柔雾 TPU + 微光丝线，适合未来感的都市夜跑系列。</p>
+            <div class="chip-row">
+              <span class="chip" id="labTag1">Gradient Mesh</span>
+              <span class="chip" id="labTag2">Mist Texture</span>
+              <span class="chip" id="labTag3">Urban Light</span>
+            </div>
+            <div class="lab-actions">
+              <button class="pill-btn" id="prevSlide">上一帧</button>
+              <button class="pill-btn ghost" id="lockMood">锁定灵感</button>
+              <button class="pill-btn" id="nextSlide">下一帧</button>
+            </div>
+          </div>
+        </div>
+        <div class="lab-stack" id="moodList" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section" id="adopt">
+      <div class="section-header">
+        <p class="eyebrow">守护行动</p>
+        <h2>把温柔做成日常的潮流</h2>
+        <p class="section-lede">选择一个行动卡片，完成后点击勾选，它会留下你的守护心跳。</p>
+      </div>
+      <div class="action-grid">
+        <label class="action-card reveal">
+          <input type="checkbox" class="action-check" />
+          <div class="action-content">
+            <h3>使用再生材质包袋</h3>
+            <p>随身携带的环保包，既是时髦配件，也是对绿犀的守护。</p>
+          </div>
+          <span class="pulse" aria-hidden="true"></span>
+        </label>
+        <label class="action-card reveal">
+          <input type="checkbox" class="action-check" />
+          <div class="action-content">
+            <h3>参加夜行漫游</h3>
+            <p>与社群一起夜跑，聆听云豹与城市的共振。</p>
+          </div>
+          <span class="pulse" aria-hidden="true"></span>
+        </label>
+        <label class="action-card reveal">
+          <input type="checkbox" class="action-check" />
+          <div class="action-content">
+            <h3>分享濒危动物贴纸</h3>
+            <p>让雪鸮的贴纸出现在每个屏幕上，传递守护的信号。</p>
+          </div>
+          <span class="pulse" aria-hidden="true"></span>
+        </label>
+      </div>
+      <div class="adopt-footer">
+        <div>
+          <p class="eyebrow">守护指数</p>
+          <div class="counter" id="counter">0</div>
+          <p class="note">每完成一项，心跳值都会亮起。</p>
+        </div>
+        <div class="glow-button" role="button" tabindex="0" id="launchBtn">触发「光晕」动画</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2024 Endear Lab · 用设计让濒危动物被看见 · 设计者：你</p>
+    <div class="footer-links">
+      <a href="#">隐私</a>
+      <a href="#">联名</a>
+      <a href="#">加入社群</a>
+    </div>
+  </footer>
+
+  <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-label="IP故事" hidden>
+    <div class="overlay-card">
+      <button class="close" id="closeOverlay" aria-label="关闭">×</button>
+      <p class="eyebrow" id="overlayLabel">IP 故事</p>
+      <h3 id="overlayTitle">Nova 云豹 · 雾间闪光</h3>
+      <p id="overlayCopy">她在夜林里轻声踩过落叶，每一次停顿都会有星尘从尾尖飘落。</p>
+      <div class="chip-row" id="overlayChips"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
